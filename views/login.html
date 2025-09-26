@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login | Food Tracker</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" 
+  />
+
+  <link rel="stylesheet" href="../views/resources/css/login.css" />
+</head>
+<body class="fondo-login">
+
+  <section class="container-fluid min-vh-100 contenedor-principal">
+    <div class="row g-0 h-100 fila-principal">
+      
+      <aside class="col-lg-6 d-flex flex-column justify-content-center align-items-center zona-formulario">
+        <div class="shadow-sm rounded p-5 w-75 caja-acceso">
+
+          <figure class="text-center mb-4 contenedor-logo">
+            <img src="../img/logo.png" alt="Logo Food Tracker" class="img-fluid rounded-circle logo-app" />
+          </figure>
+
+          <form id="loginForm" class="formulario-login mt-3">
+            <div class="mb-4 grupo-input">
+              <input 
+                type="text" 
+                id="username" 
+                class="form-control form-control-lg rounded-pill campo-texto" 
+                placeholder="Usuario" 
+                required 
+              />
+            </div>
+
+            <div class="mb-4 grupo-input">
+              <input 
+                type="password" 
+                id="password" 
+                class="form-control form-control-lg rounded-pill campo-texto" 
+                placeholder="Contraseña" 
+                required 
+              />
+            </div>
+
+            <div class="form-check text-start mb-4 opcion-recordar">
+              <input class="form-check-input check-recordar" type="checkbox" id="rememberMe" />
+              <label class="form-check-label label-recordar" for="rememberMe">
+                Recordar sesión
+              </label>
+            </div>
+
+            <div class="d-grid contenedor-boton">
+              <button type="submit" class="btn btn-success rounded-pill boton-acceder">
+                Ingresar
+              </button>
+            </div>
+          </form>
+        </div>
+      </aside>
+
+      <aside class="col-lg-6 d-none d-lg-block zona-imagen">
+        <img 
+          src="../img/login.png" 
+          alt="Vista restaurante" 
+          class="img-fluid h-100 w-100 imagen-fondo" 
+          style="object-fit: cover; object-position: center;" 
+        />
+      </aside>
+    </div>
+  </section>
+
+  <script src="../views/resources/js/login.js"></script>
+</body>
+</html>

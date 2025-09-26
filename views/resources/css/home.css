@@ -1,0 +1,83 @@
+body {
+  background-color: #f8f9fa;
+}
+
+
+.logo-app img {
+  border-radius: 10px;
+  height: 60px;
+}
+
+
+.menu-lateral {
+  background-color: #1abc9c;
+  color: white;
+  border-radius: 18px;
+  padding: 20px;
+  min-height: 80vh;
+}
+.menu-lateral h4 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+}
+.menu-lateral hr {
+  border-top: 2px solid rgba(255, 255, 255, 0.4);
+}
+.menu-lateral .opcion-lateral {
+  background-color: white;
+  color: black;
+  font-weight: 500;
+  border-radius: 25px; 
+  display: block;
+  text-align: center;
+  padding: 12px;
+  margin-bottom: 15px;
+  font-family: "Verdana", sans-serif;
+  transition: 0.3s;
+}
+.menu-lateral .opcion-lateral:hover {
+  background-color: #f1f1f1;
+  transform: scale(1.04);
+}
+
+
+.contenido-principal {
+  background-color: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.05);
+}
+.contenido-principal h1 {
+  font-family: "Georgia", serif;
+  color: #7f8c8d;
+}
+.contenido-principal p {
+  font-family: "Georgia", serif;
+  color: #95a5a6;
+  font-size: 1.4rem;
+}
+
+
+.entrada-dato {
+  border-radius: 50px !important; 
+  font-family: "Tahoma", sans-serif;
+  padding: 10px 15px;
+}
+
+
+.boton-agregar {
+  background-color: #28a745;
+  border: none;
+  border-radius: 12px;
+  padding: 10px;
+  color: white;
+  font-size: 1rem;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.boton-agregar:hover {
+  background-color: #218838;
+}

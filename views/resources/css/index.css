@@ -1,0 +1,48 @@
+body {
+  background-image: url("../../../img/index.webp");
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  color: #f5f5f5;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.text-center {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 2rem 3rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+
+#mensaje-bienvenida {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 0.8rem;
+  color: #ffda79;
+}
+
+
+.lead {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  color: #eaeaea;
+}
+
+.btn-outline-primary {
+  font-size: 1.2rem;
+  padding: 0.6rem 1.6rem;
+  border-width: 2px;
+  border-radius: 2rem;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #17c694;
+  border-color: #17c694;
+  color: #111;
+  transform: scale(1.05);
+}

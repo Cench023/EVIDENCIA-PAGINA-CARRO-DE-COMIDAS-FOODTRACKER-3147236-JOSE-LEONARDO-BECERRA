@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página de Inicio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+
+  <link rel="stylesheet" href="./views/resources/css/index.css" />
+</head>
+<body>
+
+  <div class="text-center">
+    <h2 class="mb-3" id="mensaje-bienvenida"></h2>
+    <p class="lead">
+      ¡Qué gusto tenerte nuevamente en 
+      <span class="fw-bold">FoodTracker</span>!
+    </p>
+    <a href="./views/login.html" class="btn btn-outline-primary mt-2">
+      Ir al Login
+    </a>
+  </div>
+
+ 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+  
+    document.getElementById("mensaje-bienvenida").textContent = "Bienvenidos 👋";
+  </script>
+</body>
+</html>
